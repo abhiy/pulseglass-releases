@@ -1,15 +1,19 @@
-# PulseGlass Android APK Downloads (v2.0.1)
+# Abhi Bitcoin Android APK Downloads (v3.0.0)
 
-Direct Chrome downloads for **PulseGlass v2.0.1 Full Edition** (`minSdk 24 / Android 7.0+`, `targetSdk 34 / Android 14`, verified **v2 + v3 signature**, `zipalign` OK).
+Direct Chrome downloads for **Abhi Bitcoin v3.0.0 Full Edition** (`minSdk 24 / Android 7.0+`, `targetSdk 34 / Android 14`, verified **v2 + v3 signature**, `zipalign` OK).
 
-## Download Links
-- **[PulseGlass-v2.0.1-arm64.apk (17.3 MB)](https://github.com/abhiy/pulseglass-releases/raw/main/PulseGlass-v2.0.1-arm64.apk)** — Recommended for modern 64-bit Android phones
-  - SHA-256: `8047e71508aee973893da3badf17585b4ab6391a015e00281e88502ed7572b68`
-- **[PulseGlass-v2.0.1-armv7.apk (14.8 MB)](https://github.com/abhiy/pulseglass-releases/raw/main/PulseGlass-v2.0.1-armv7.apk)** — For 32-bit Android phones
-  - SHA-256: `578793d15fa7a8504302ada17449ab4cc70ce022d393449c805cd7943d49197e`
+## Latest Download Links (v3.0.0)
+- **[AbhiBitcoin-v3.0.0-arm64.apk (17.4 MB)](https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v3.0.0-arm64.apk)** — Recommended for modern 64-bit Android phones
+  - SHA-256: `92b4ce260311956e129bd29a6127b9ec15b3600acc2e8fd88225268a9d117dd7`
+- **[AbhiBitcoin-v3.0.0-armv7.apk (15.0 MB)](https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v3.0.0-armv7.apk)** — For 32-bit Android phones
+  - SHA-256: `fe84b9bcc85e15a367f851fb807787b8eab011686db722e7a0d378dd533af4ae`
 
-## Install Steps
-1. Tap the download link above in Chrome and wait for 100% download.
-2. Uninstall any older PulseGlass version first (if installed).
-3. Tap the downloaded APK → Allow **Install unknown apps** → **Install**.
-4. Open **Settings** or **Arena → Alert Rules** to enable **Hindi AI Voice Alerts (24/7)**.
+## What's New in v3.0.0
+- App renamed to **Abhi Bitcoin**
+- **Real-time moving price & live candles** via Binance Futures WebSocket (`@kline`) + auto fallback tick
+- **Pinch Zoom In/Out + Horizontal Pan + `+ / - / Reset` buttons** (120 live candles)
+- **6 Timeframes:** `1m`, `5m`, `15m`, `1h`, `4h`, `1D`
+- **Pump Pressure & Buying/Selling Pressure** live meters
+- **Market Regime (`BULLISH` / `BEARISH` / `SIDEWAYS`) + Multi-TF Signals (`15m / 1h / 4h / 1D`)**
+- **Chart Terminal `AI` Button:** Instant Entry Zone, Stop Loss, TP1/TP2/TP3, Overall Trading Rules, **Plot on Chart**, & Hindi AI voice summary
+- **24/7 Background Hindi AI Voice Alerts:** Big Order Buy/Sell, **1H & 1D High/Low Sweeps**, and Big Crypto News
