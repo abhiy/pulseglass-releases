@@ -1,24 +1,26 @@
 # Abhi Bitcoin — Android APK Downloads
 
-Direct Chrome download links for **Abhi Bitcoin v5.0.0 Full Edition** (formerly PulseGlass) — signed (`v2 + v3`), zipaligned, `minSdk 24` (Android 7.0+), `targetSdk 34` (Android 14).
+Direct Chrome download links for **Abhi Bitcoin v6.0.0 – Ultimate Institutional Edition** — signed (`v2 + v3`), zipaligned, `minSdk 24` (Android 7.0+), `targetSdk 34` (Android 14).
 
-## Latest Release: v5.0.0 Full Edition
+## Latest Release: v6.0.0 – Ultimate Institutional Edition
 
 | Build | Direct Chrome Download | Size | SHA-256 |
 |---|---|---|---|
-| **ARM64 (Recommended — modern phones)** | [AbhiBitcoin-v5.0.0-arm64.apk](https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v5.0.0-arm64.apk) | 17,647,759 bytes (17.6 MB) | `e5bf635e8d9ece80f506cba05fff408b3c6110e2ce858fd24ce0be9af038bd70` |
-| **ARMv7 (Older 32-bit Android phones)** | [AbhiBitcoin-v5.0.0-armv7.apk](https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v5.0.0-armv7.apk) | 15,284,371 bytes (15.3 MB) | `a5bc0a44a65fcf272cf56c0662b49e72115c9c77d7cdcbf2a2071c6d3ffae222` |
+| **ARM64 (Recommended — modern phones)** | [AbhiBitcoin-v6.0.0-arm64.apk](https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v6.0.0-arm64.apk) | 17,844,367 bytes (17.8 MB) | `59f1ea1996cee39ae60af0284b3e6a0cc004c421fbdcc716bfef1cf94793807a` |
+| **ARMv7 (Older 32-bit Android phones)** | [AbhiBitcoin-v6.0.0-armv7.apk](https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v6.0.0-armv7.apk) | 15,448,211 bytes (15.4 MB) | `4f245923009047f246f10be2bdf4cbdf224c47c5b8ef7487849c9486ccd280a3` |
 
-### What's New in v5.0.0
-- **Upgraded Liquidations Dashboard**: 150-event live buffer (`!forceOrder@arr`), rolling **1m / 5m / Session** totals, **`CALM / ELEVATED / CASCADE`** alert banner + Hindi voice alert (≥ `$1M` spike or ≥ `$2M` in 60s), coin symbol filter chips (`All / BTC / ETH / SOL / XRP / HYPE / Selected`), **Top Liquidated Coins** breakdown, timestamps, and **`10x / 25x / 50x / 100x` Leverage Liq Clusters** (`EST. OI MODEL`).
-- **Full Persistent Local Storage (`pulseglass_prefs.json`)**: Saves Paper Trades, Balance, Custom Alerts, Voice Watchlist, `₹ INR` currency toggle, Daily Loss Limit, and Chart Drawings across restarts.
-- **SMC Engine on Chart**: Auto **BOS / CHoCH**, **Bullish & Bearish Order Blocks (`OB+` / `OB-`)**, and **Equal Highs/Lows (`EQH` / `EQL`)**.
-- **Volume Profile (`VPVR`)**: Right-edge horizontal buy/sell volume bars + **`POC`** dashed amber line.
-- **Bar-by-Bar Chart Replay Mode** (`◀ Back | ▶ Next | Live`) + **Interactive Tap-to-Place Drawings** (`Tap S/R`, `Tap ENT`, `Tap SL`, `Tap TP`) + **2x Split Chart View**.
-- **OI + Price & CVD/RSI Divergence Scanner** + **Live Order Book Wall Detector** (in-app panel + 24/7 background Hindi voice alert in `PulseAiVoiceService.kt`).
-- **IST Killzone & Session Clocks** (`Asia`, `London`, `NY Kill`, `CME Close`) + **Top 5 High-Confluence Setups Scanner** (150+ coins auto-scan).
-- **Paper Trading Performance Analytics & Discipline**: `Win Rate`, `Profit Factor`, `Max Drawdown`, `Best Coin`, `Best Hour IST`, **Daily Loss Limit Guard**, **Pre-Trade 4-Check Checklist**, **Auto TP1 Breakeven Voice Alert**, and **CSV Export / Shareable Plan & PnL Summary**.
+### What's New in v6.0.0
+- **Institutional Command Center (`INTEL` button)**:
+  - **Order Flow Pro**: Live Footprint Bid×Ask ladder, Net Delta, Delta %, CVD, CVD Divergence, Stacked Imbalances, Volume Absorption, Buyer/Seller Exhaustion, Inferred Iceberg-like Replenishment (`INFERRED`), Live `aggTrade` WebSocket Whale Tape (`$100K / $500K / $1M / $5M`).
+  - **SMC Pro 2.0**: External/Internal Structure, BOS/CHoCH/MSS, OB+/OB-, Breaker & Mitigation Blocks, FVG/iFVG, BPR, Premium/Discount/OTE (`0.618–0.786`), IDM, AMD Model — every zone carries **Strength (0–100)** & **Status (`VALID / MITIGATED / INVALIDATED`)**.
+  - **Liquidity Intelligence**: BSL/SSL, EQH/EQL, Walls, **Wall Pulling & Refill Detection** (real L2 snapshot diff), Magnet Bias, Distance %, Strength Score, Real vs Estimated labels.
+  - **AI Signal Engine v6.0**: `STRONG BUY / BUY / WAIT / SELL / STRONG SELL`, 12-component explainable score breakdown, Setup Score (NOT win probability), Entry/SL/TP1-3, Expiry, Invalidation, Rationale.
+  - **Backtesting Lab (Zero Look-Ahead)**: 6 Strategies (`SMC / CVD / EMA Cross / VWAP / Liq Sweep / Multi-TF`), Fees + Slippage + Funding simulation, Walk-Forward (`IS 70% / OOS 30%`), Equity Curve, Strategy Comparison.
+  - **Health & DB Center**: Manipulation Risk Indicators (`0–100`, never claims proven manipulation), ATR Stop & Risk of Ruin, Global MCap/BTC.D/Stable.D/Altseason/Spot-Fut Basis (CoinGecko + Binance Spot), WS Health & Error Logs, **SQLite Historical Recorder (`AbhiDatabase.kt`)** with Export Liq CSV, JSON Backup & Retention Pruning (`7d/30d/90d`).
+- **Android Keystore AES-256-GCM Encrypted API Key Vault (`KeystoreVault.kt`)**.
+- **Voice Assistant 2.0**: Language (`Hindi / Hinglish / English`), Quiet Hours (`23:00–07:00 IST`), duplicate alert deduplication (60s cooldown).
+- **Pro Chart Upgrades**: Real **Heikin Ashi** & **Renko** transforms alongside solid Red/Green Candles, Deep Black (`#000000`) & Light Theme toggle, **Hindi News Summary + Impact Score (`X/10`)**.
 
 ## Previous Releases
+- v5.0.0: [AbhiBitcoin-v5.0.0-arm64.apk](https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v5.0.0-arm64.apk) · [AbhiBitcoin-v5.0.0-armv7.apk](https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v5.0.0-armv7.apk)
 - v4.0.0: [AbhiBitcoin-v4.0.0-arm64.apk](https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v4.0.0-arm64.apk) · [AbhiBitcoin-v4.0.0-armv7.apk](https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v4.0.0-armv7.apk)
-- v3.0.0: [AbhiBitcoin-v3.0.0-arm64.apk](https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v3.0.0-arm64.apk) · [AbhiBitcoin-v3.0.0-armv7.apk](https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v3.0.0-armv7.apk)
