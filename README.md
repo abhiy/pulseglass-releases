@@ -1,5 +1,23 @@
 # Abhi Bitcoin — Android APK Downloads
 
+## Abhi Bitcoin v7.2.0 (Latest) — Market Regime Filter, Per-Exchange Data Quality Monitor & 100% Live Data Transparency
+
+- **ARM64 (Modern Phones):** https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v7.2.0-arm64.apk
+  - Size: `17975439` bytes (18.0 MB)
+  - SHA-256: `61b4a0ca3dbc69425fd7f6e4ad626b23bd54c83316744e285d6c602f1d3b538f`
+- **ARMv7 (32-bit / Older Phones):** https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v7.2.0-armv7.apk
+  - Size: `15644819` bytes (15.6 MB)
+  - SHA-256: `88356119437d4d495143028a3f4ebf68b87ba62dd7ad8fffde4759b89dbf543f`
+
+### What's New in v7.2.0
+- **Market Regime Detection + Setup Filter** (`TRENDING`, `RANGING`, `HIGH VOLATILITY`, `LOW VOLATILITY`) using ATR(14)%, volatility ratio vs baseline, Bollinger Band width, Choppiness Index (14), and Kaufman Efficiency Ratio.
+- Auto-tags every `5m / 15m / 1h / 4h / 1D` Sweep+BOS setup as **`PASS` / `CAUTION` / `FILTERED`** with English + Hindi reasons and a persistent **`Auto-Filter Setups by Regime`** toggle (never silently hides setups).
+- **Per-Exchange Data Quality Monitor (`INTEL → Data Quality`)** covering all 6 independent feeds (`Binance SPOT`, `Binance FUTURES`, `OKX FUTURES`, `Bybit FUTURES`, `Gate.io FUTURES`, `Hyperliquid FUTURES`): Feed Latency (ms), Missing Candles count, WebSocket Disconnect count (`WS+REST` vs `REST`), Stale Age (seconds), and Price Difference vs Median (`$ diff` & `bps`).
+- **100% Live Data Transparency Banner** across Chart, Intel Hub, and Signals clearly showing `100% LIVE`, `LIVE + REST`, `STALE LIVE`, or `SNAPSHOT (NOT LIVE)` — replaced misleading `FEED` label with honest `REST LIVE` / `STALE` / `FALLBACK`.
+- Preserves all v7.1.0 & v7.0.0 modules (`Sweep+BOS`, `BTC v7.0`, `Spot/Fut`, `Footprint`, `Order Flow`, `SMC 2.0`, `Liquidity`, `AI v6.0`, `Backtest`, SQLite Recorder).
+
+---
+
 ## Abhi Bitcoin v7.1.0 (Latest) — SMC Liquidity Sweep + BOS (5m · 15m · 1h · 4h · 1D)
 
 - **ARM64 (Modern Phones):** https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v7.1.0-arm64.apk
