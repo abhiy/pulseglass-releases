@@ -1,5 +1,24 @@
 # Abhi Bitcoin — Android APK Downloads
 
+## Abhi Bitcoin v7.1.0 (Latest) — SMC Liquidity Sweep + BOS (5m · 15m · 1h · 4h · 1D)
+
+- **ARM64 (Modern Phones):** https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v7.1.0-arm64.apk
+  - Size: `17909903` bytes (17.9 MB)
+  - SHA-256: `d4559c58763d471edb95562b0d006e5b00dbf5cd7efbe0a8db30a5903a43a0a9`
+- **ARMv7 (32-bit / Older Phones):** https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v7.1.0-armv7.apk
+  - Size: `15595667` bytes (15.6 MB)
+  - SHA-256: `b884292353c26fbea24aab572cafadd01ea0b108fb8cc7a42a3b0923c71b6900`
+
+### What's New in v7.1.0
+- Dedicated **SMC Liquidity Sweep + BOS** engine across **5m, 15m, 1h, 4h, 1D** (`BUY` / `SELL` / `WAIT` with `CONFIRMED`, `SWEEP ONLY`, `WAITING` stages and `LIVE` / `CACHED` tags).
+- Automatic **Sweep level, BOS level, Entry Zone, Stop Loss, TP1/TP2/TP3, R:R**, and **Strength** score.
+- One-tap **Plot on Chart** draws `SWEEP`, `BOS`, `ENT`, `SL`, `TP1`, `TP2`, `TP3` directly on the candlestick chart while preserving manual drawings.
+- Available in **INTEL → Sweep+BOS**, **Chart** (5-TF matrix strip), and **AI 8-Check Signals** (5-TF strip).
+- **Hindi AI Voice** alerts for fresh live confirmed Sweep+BOS setups (deduplicated) + manual speaker button per timeframe.
+- Analytical / paper-trading only; preserves all v7.0.0 modules (`BTC v7.0`, `Spot/Fut`, `Footprint`, `Order Flow`, `SMC 2.0`, `Liquidity`, `AI v6.0`, `Backtest`, `Health & DB`).
+
+---
+
 Direct Chrome download links for **Abhi Bitcoin v7.0.0 – BTC Institutional Smart Money Trading Terminal** — signed (`v2 + v3`), zipaligned, `minSdk 24` (Android 7.0+), `targetSdk 34` (Android 14).
 
 ## Latest Release: v7.0.0 – Institutional Trading Upgrade
