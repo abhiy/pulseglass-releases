@@ -1,5 +1,30 @@
 # Abhi Bitcoin — Android APK Downloads
 
+## Abhi Bitcoin v7.3.0 (Latest) — ForexFactory + Investing.com Live News & Hindi Big News Alerts
+
+- **ARM64 (Modern Phones):** https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v7.3.0-arm64.apk
+  - Size: `18057359` bytes (18.1 MB)
+  - SHA-256: `bc5a2d11e7975d840c86a63eb920f0a85c26ec1828c3ff146d3db929e5bd1a59`
+- **ARMv7 (32-bit / Older Phones):** https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v7.3.0-armv7.apk
+  - Size: `15743123` bytes (15.7 MB)
+  - SHA-256: `04a54e7ce9606c40cbcba1f45820105f14d362b881e0e86dfc0792a00424779e`
+
+### What's New in v7.3.0
+- **Live ForexFactory Economic Calendar** (`nfs.faireconomy.media/ff_calendar_thisweek.json`) with **IST conversion**, live **countdown (`LIVE NOW`, `in 24m`, `PASSED`)**, Forecast vs Previous, High/Medium/Low impact badges, and Hindi caution advice.
+- **Live Investing.com Official RSS Feeds** + CoinTelegraph backup:
+  - Investing.com Crypto/BTC (`news_301.rss`)
+  - Investing.com Stock/Macro News (`news_25.rss`)
+  - Investing.com Economy (`news_14.rss`)
+  - Investing.com Forex (`news_1.rss`)
+  - Investing.com Economic Indicators (`news_95.rss`)
+  - CoinTelegraph (`cointelegraph.com/rss`)
+- **Fixed Background Kotlin Service (`PulseAiVoiceService.kt`)**: replaced dead CryptoCompare (`401`) API with live Investing.com RSS + ForexFactory High-Impact JSON (alerts in Hindi within 30 minutes of High-impact events & on breaking 8+/10 news).
+- **Macro Risk Window Banner** on Chart & Signals whenever a ForexFactory High-impact event is within `[-15m, +45m]` or a `9/10+` breaking story just arrived.
+- **Per-Source Feed Health Strip** (`LIVE` / `OFF`, latency `ms`, item count), filter chips (`All`, `Big 8+`, `Inv BTC`, `Macro`, `Forex`, `ForexFactory`), **`Hindi Brief Suno`**, per-card Hindi speaker, and **Copy Article Link**.
+- Preserves all v7.2.0, v7.1.0, and v7.0.0 modules.
+
+---
+
 ## Abhi Bitcoin v7.2.0 (Latest) — Market Regime Filter, Per-Exchange Data Quality Monitor & 100% Live Data Transparency
 
 - **ARM64 (Modern Phones):** https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v7.2.0-arm64.apk
