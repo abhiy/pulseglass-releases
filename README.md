@@ -1,5 +1,29 @@
 # Abhi Bitcoin — Android APK Downloads
 
+## Abhi Bitcoin v8.0.0 (Latest) — Institutional Terminal & Autonomous AI Sweep Trading System
+
+- **ARM64 (Modern Phones):** https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v8.0.0-arm64.apk
+  - Size: `18188431` bytes (18.2 MB)
+  - SHA-256: `5e709140d394ba4225b5955a894ba7b2bab7e5262752acabcd9b95f1c39b084d`
+- **ARMv7 (32-bit / Older Phones):** https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v8.0.0-armv7.apk
+  - Size: `15890579` bytes (15.9 MB)
+  - SHA-256: `ed2aaa8c7375ce4e529c519a5d8994448036a2f5c4800ecbabbc3e9293458978`
+
+### What's New in v8.0.0
+- **9 Independent Live Public Feeds** (added **Bybit Spot**, **OKX Spot**, and **Gate.io Spot** alongside Binance Spot/Futures, Bybit Linear, OKX Swap, Gate.io USDT Perp, and Hyperliquid).
+- **Full 7-Timeframe Support (`1m · 5m · 15m · 30m · 1h · 4h · 1D`)** across Charts, Data Quality Monitor, and v8.0 Multi-TF Alignment Matrix.
+- **Autonomous AI Sweep Agent (`INTEL → AI v8.0`)**:
+  - **10-Check High Sweep SELL** & **10-Check Low Sweep BUY** deterministic engines.
+  - **Closed-candle anti-repainting:** confirmed signals use bar `n - 2`; live forming-bar sweeps are tagged `PROVISIONAL`.
+  - **Paper Trading Autopilot** on real market prices: partial profits (`40%` TP1 → SL to breakeven, `30%` TP2 → trailing stop, `30%` TP3), **never widens SL**, realistic fees & slippage, daily/monthly P&L, CSV Trade Journal export.
+  - **Advanced Risk Guard:** default `0.5%` risk/trade (max `1.0%`), `-2.0%` daily loss stop, `3` max consecutive losses, max `1` simultaneous position, min `1:2` R:R, duplicate-setup guard, and red **Emergency Kill Switch**.
+  - **Real Exchange Execution Adapter (Safety Locked):** Keystore AES-256-GCM credentials (Binance Futures & Bybit Linear, NO withdrawal permission), dual-gate unlock (`>= 5` paper trades + creds + user authorization + kill switch OFF), idempotent `clientOrderId` dedup — live POST remains hard-locked until separate security testing.
+- **Monte Carlo Backtesting (200 seeded runs):** P5 / Median / P95 / Risk of Ruin + complete trade-by-trade report preview.
+- **Upgraded Hindi & English AI Bitcoin Assistant:** grounded in live CVD, OI, Funding, Whales, Liquidations, Sweep Agent, Market Regime, Risk Guard, and Backtest data.
+- Preserves ALL v7.3.0, v7.2.0, v7.1.0, and v7.0.0 modules (`ForexFactory + Investing.com`, `Sweep+BOS`, `Regime Filter`, `Data Quality Monitor`, `Spot/Fut`, `Footprint`, SQLite Recorder).
+
+---
+
 ## Abhi Bitcoin v7.3.0 (Latest) — ForexFactory + Investing.com Live News & Hindi Big News Alerts
 
 - **ARM64 (Modern Phones):** https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v7.3.0-arm64.apk
