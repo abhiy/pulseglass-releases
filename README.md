@@ -1,5 +1,29 @@
 # Abhi Bitcoin — Android APK Downloads
 
+## Abhi Bitcoin v8.2.0 (Latest) — Ultimate 19-Panel Institutional Suite (Helix Gauge, Live Deribit GEX, DOM Surface, TPO, Correlation)
+
+- **ARM64 (Modern Phones):** https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v8.2.0-arm64.apk
+  - Size: `18253967` bytes (18.3 MB)
+  - SHA-256: `659e16c654cb026c2378148e218b6050c2311beca88c9f2bb0687eb430c7a618`
+- **ARMv7 (32-bit / Older Phones):** https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v8.2.0-armv7.apk
+  - Size: `16038035` bytes (16.0 MB)
+  - SHA-256: `fa085d84e2734ebe22f4b14fb5264aa0cf2e764579ff9adb299fa3f042b4a895`
+
+### What's New in v8.2.0 (All 19 User Reference Screenshots Integrated)
+- **New `Helix/GEX` Workspace** (1-tap from **`Charts → HELIX`** and **`INTEL → Helix/GEX`**), accelerated with `RepaintBoundary` on every custom chart:
+  - **Master Conviction Radial Gauge (0.0–10.0 arc needle)** + 5-bar Component Breakdown + AMD Phase + Thesis *(Helix style)*.
+  - **Live Deribit BTC Options GEX & OPEX Terminal** (`990` real live contracts via Deribit public API): live **OPEX Countdown**, **Call Wall**, **Put Wall**, **Max Pain**, **Put/Call Ratio**, **ATM IV%**, and Call/Put OI Strike Bar Chart *(BackQuant / Kiyotaka style)*.
+  - **MMT Footprint Total Vol & Delta Vol Strip** beneath recent bars.
+  - **DOM Surface Session Heatmap + Executed Trade Bubbles** (recorded from live order-book snapshots, capped at 24 rows for smooth low-RAM Android performance).
+  - **TPO Market Profile** (`VAL / POC / VAH` + 70% Value Area block histogram) *(Quantower style)*.
+  - **RFQ Aggregated Multi-Tier Spread Ladder** (`BTC / ETH / SOL` tiered bps spread cards).
+  - **Real Pearson Correlation Matrix** (`BTC / ETH / SOL / BNB / XRP` — computed from real cached candle returns; never fabricated).
+  - **Pulsar Risk Controls** (`Daily Loss` meter + `Drawdown %` + **`Close Wins` / `Close Loss` / `Close All`** quick paper controls).
+  - **Compact Market Movers Heatmap Grid** (12 top movers, tap to open Chart).
+- Preserves 100% of v8.1.0 (`Pro Term`), v8.0.0 (`AI v8.0`, `Paper Autopilot`, `Risk Guard`, locked Real Adapter, `Monte Carlo`), v7.3.0 (`ForexFactory + Investing.com`), v7.2.0 (`Regime Filter`, `Data Quality Monitor`), and v7.1.0 (`Sweep+BOS`).
+
+---
+
 ## Abhi Bitcoin v8.1.0 (Latest) — Pro Terminal UI Edition (MMT Pro / Aggr / Kraken / Exocharts Inspired)
 
 - **ARM64 (Modern Phones):** https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v8.1.0-arm64.apk
