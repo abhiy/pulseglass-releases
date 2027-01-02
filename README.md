@@ -1,5 +1,27 @@
 # Abhi Bitcoin — Android APK Downloads
 
+## Abhi Bitcoin v8.1.0 (Latest) — Pro Terminal UI Edition (MMT Pro / Aggr / Kraken / Exocharts Inspired)
+
+- **ARM64 (Modern Phones):** https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v8.1.0-arm64.apk
+  - Size: `18188431` bytes (18.2 MB)
+  - SHA-256: `c6ca969b65e5f06178b17785caed2a97306b3e98164e0b2e67047761e626c734`
+- **ARMv7 (32-bit / Older Phones):** https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v8.1.0-armv7.apk
+  - Size: `15956115` bytes (16.0 MB)
+  - SHA-256: `75d162459f1b3dd215efa395b65cd45a500115f5cdff1caace2394e25ed65ee9`
+
+### What's New in v8.1.0
+- **New `PRO TERM` Workspace** (1-tap from **`Charts → PRO TERM`** and **`INTEL → Pro Term`**):
+  - **BTC / ETH / SOL Live Ticker Cards** with real cached-close mini sparklines (zero synthetic randomness).
+  - **Multi-Exchange Quotes Strip** across all 9 live Spot+Futures feeds with `$ diff` vs median & latency (`ms`).
+  - **CVD Suite (`Spot Agg` vs `Perp Agg`)** with centered zero-axis horizontal delta bars per exchange (MMT Pro / Aggr style).
+  - **Cumulative Order Book Depth Curve** (Kraken Pro mountain chart) + **DOM Liquidity Ladder** with shaded `WALL` highlights.
+  - **Split Bid/Ask Volume Profile** with `POC` highlight and compact delta labels (Exocharts style).
+  - **Whale-Highlighted Live Trade Tape** (full-row neon green/red highlight for `$100K+` executed prints, `$5K+ / $25K+` & `WHALES` filters).
+  - **Responsive 2-Column Layout** on wide/landscape screens + **Live Dual `IST` / `UTC` Clock & Latency Footer**.
+- Preserves 100% of v8.0.0 (`AI v8.0`, `Paper Autopilot`, `Risk Guard`, locked Real Adapter, `Monte Carlo`, `ForexFactory + Investing.com`, `Sweep+BOS`, `Regime Filter`, `Data Quality Monitor`, SQLite Recorder).
+
+---
+
 ## Abhi Bitcoin v8.0.0 (Latest) — Institutional Terminal & Autonomous AI Sweep Trading System
 
 - **ARM64 (Modern Phones):** https://raw.githubusercontent.com/abhiy/pulseglass-releases/main/AbhiBitcoin-v8.0.0-arm64.apk
